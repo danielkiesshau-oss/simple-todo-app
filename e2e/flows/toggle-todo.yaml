@@ -1,0 +1,15 @@
+appId: host.exp.exponent
+testFlowName: "Toggle Todo Completion"
+---
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    text: "Book an appointment"
+- waitForAnimationToEnd
+- assertVisible:
+    text: "Book an appointment"
+- tapOn:
+    text: "Book an appointment"
+- waitForAnimationToEnd
+- assertVisible:
+    text: "Book an appointment"

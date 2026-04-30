@@ -1,0 +1,4 @@
+appId: host.exp.exponent
+testFlowName: "Run All Tests"
+---
+- runFlow: flows/toggle-todo.yaml

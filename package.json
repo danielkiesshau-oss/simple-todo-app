@@ -8,7 +8,11 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "e2e:check": "./e2e/run.sh check",
+    "e2e:list": "./e2e/run.sh list",
+    "e2e": "./e2e/run.sh all",
+    "e2e:debug": "./e2e/run.sh debug"
   },
   "dependencies": {
     "@expo/vector-icons": "^15.0.3",
